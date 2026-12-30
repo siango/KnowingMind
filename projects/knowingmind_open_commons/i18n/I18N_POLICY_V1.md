@@ -45,6 +45,34 @@ Religious/philosophical terms require terminology records that can preserve:
 
 Do not force one English/Chinese/Thai term across traditions when meanings differ.
 
+## Proposed Thai–English terminology reference
+
+For Thai public documentation and UI copy, the following wording is proposed for
+native-language and domain review. This is a terminology aid, not a new source of
+Dhamma authority or a certification of any religious claim.
+
+| English term | Proposed Thai wording | Usage / boundary |
+| --- | --- | --- |
+| SOURCE > MODEL | ให้ความสำคัญกับแหล่งอ้างอิงเหนือผลจากโมเดล AI | Preserve the priority of source evidence over model output. |
+| Source | แหล่งที่มา | The original source; do not conflate it with the record of its provenance. |
+| Canon | ชุดแหล่งคำสอนที่ได้รับการรับรอง | Domain-specific; in DHAMMA_GROUNDED_AI the declared Canon authority is `VERIFIED_TIPITAKA` (พระไตรปิฎกที่ผ่านการตรวจสอบ). Do not apply this identification to other traditions or treat AI output as Canon. |
+| Provenance | ที่มาและประวัติที่ตรวจสอบย้อนกลับได้ | Includes traceability to the source and, where relevant, the version and transformation/review history. Translation provenance is separate from original-source provenance. |
+| Evidence | หลักฐาน | Keep the cited evidence and its version identifiable so it can be checked again. |
+| Interpretation | การตีความ | A reading of the evidence that may be revised; distinguish it from the evidence itself. |
+| AI Analysis | การวิเคราะห์โดย AI | Model-produced analysis, not source text, Canon or a spiritual authority. |
+| Library | คลังความรู้ | A collection of knowledge; do not imply that every item is Canon. |
+| Practice | การปฏิบัติ | Keep distinct from Canon, Library and AI Analysis; do not imply attainment certification. |
+| Contributor | ผู้ร่วมพัฒนา | Includes code, translation, documentation, content, reviews and other contributions, not only software development. |
+| Reviewer | ผู้ตรวจทาน | Reviews quality and scope; not necessarily a domain reviewer or independent verifier. |
+| Public / Private | สาธารณะ / ส่วนที่ไม่เปิดเผยต่อสาธารณะ | Visibility describes access and disclosure, not doctrinal authority or verification status. |
+
+Reference the existing [project charter](../PROJECT_CHARTER_V1.md),
+[architecture](../architecture/ARCHITECTURE_V1.md),
+[governance](../governance/GOVERNANCE_V1.md) and
+[public/private boundary](../architecture/PUBLIC_PRIVATE_BOUNDARY_V1.md)
+when resolving terminology in context. Preserve the distinction between source,
+evidence, interpretation and AI analysis instead of treating them as synonyms.
+
 ## UI requirements
 
 Critical public-alpha surfaces must support all launch locales:
